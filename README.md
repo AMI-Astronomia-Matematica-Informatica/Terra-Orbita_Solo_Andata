@@ -7,7 +7,7 @@ Il software combina un motore fisico-numerico basato sul **Modello Runge–Kutta
 ## Caratteristiche Principali
 
 * **7 Lanciatori Reali Precaricati:** *SpaceX Falcon 9 Block 5*, *Rocket Lab Electron*, *SpaceX Starship + Super Heavy*, *Blue Origin New Glenn*, *NASA Saturn V*, *ESA Ariane 62* e *SpaceX Falcon Heavy*.
-* **Progettista Assistito (Wizard) & Archivio Motori (`.txt`):** crea lanciatori personalizzati a 2 stadi e definisci nuovi motori secondo i limiti fisici reali (\(I_{\text{sp}}\) per propellente e rapporto spinta/peso strutturale.
+* **Progettista Assistito (Wizard) & Archivio Motori:** crea lanciatori personalizzati a 2 stadi e definisci nuovi motori secondo i limiti fisici reali per propellente e rapporto spinta/peso strutturale.
 * **Analisi Comparativa in Scala:** confronta visivamente i diametri aerodinamici in scala reale e 9 parametri chiave di stadio tra tutti i lanciatori del database.
 * **Diagnostica Fisica dei Fallimenti:** rileva automaticamente l'insufficienza di spinta statica al decollo, l'esaurimento del propellente prima della velocità orbitale o la spinta insufficiente del 2° stadio, tracciando la traiettoria balistica fino all'impatto al suolo.
 * **Plancia Telemetrica Interattiva & Esportazioni:**
