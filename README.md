@@ -3,6 +3,12 @@ Simulatore didattico sviluppato in Python per studiare l'ascesa atmosferica e l'
 Il software combina un motore fisico-numerico basato sul **Modello Runge–Kutta del 4° ordine (RK4)** e **Newton–Raphson bidimensionale (Shooting Method)** con un'interfaccia grafica interattiva che permette sia di testare **7 lanciatori storici e moderni** sia di progettare razzi e motori inediti.
 
 ---
+
+## Aggiornamenti
+08/12/2026: Modello Fisico-Matematico Simulatore: Migliorato layout documento
+
+---
+
 ## Struttura del Repository e Documentazione
 
 Clicca sui collegamenti sottostanti per visualizzare o scaricare direttamente il codice sorgente e i documenti tecnici:
