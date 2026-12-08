@@ -8,13 +8,13 @@ Il software combina un motore fisico-numerico basato sul **Modello Runge–Kutta
 Clicca sui collegamenti sottostanti per visualizzare o scaricare direttamente il codice sorgente e i documenti tecnici:
 
 * **Codice Sorgente:**
-  * [`terra_orbita.py`](./docs/src/terra_orbita.py) — Simulatore orbitale completo in Python (Versione Italiana).
+  * [`terra_orbita.py`](./src/terra_orbita.py) — Simulatore orbitale completo in Python (Versione Italiana).
 
 * **Documentazione Tecnica e Divulgativa (cartella `docs/`):**
-  * [**Articolo Divulgativo** (`Terra-Orbita (Solo Andata) - Articolo Divulgativo.pdf`)](./docs/pdf/Terra-Orbita%20(Solo%20Andata)%20-%20Articolo%20Divulgativo.pdf) — Introduzione alla meccanica orbitale e analisi simulatore.
-  * [**Manuale Utente Simulatore** (`Manuale_Utente.pdf`)](./docs/pdf/Manuale%20Utente%20Simulatore.pdf) — Guida operativa all'interfaccia grafica del simulatore.
-  * [**Modello Fisico-Matematico** (`Modello Fisico-Matematico Simulatore.pdf`)](./docs/pdf/Modello%20Fisico-Matematico%20Simulatore.pdf) — Trattazione formale delle equazioni, metodi RK4 / Newton–Raphson ed esempio numerico Falcon 9
-  * [**Analisi Codice** (`Analisi Codice Simulatore.pdf`)](./docs/pdf/Analisi%20Codice%20Simulatore.pdf) — Spiegazione dettagliata delle funzioni, variabili e algoritmi implementati.
+  * [**Articolo Divulgativo** (`Terra-Orbita (Solo Andata) - Articolo Divulgativo.pdf`)](./pdf/Terra-Orbita%20(Solo%20Andata)%20-%20Articolo%20Divulgativo.pdf) — Introduzione alla meccanica orbitale e analisi simulatore.
+  * [**Manuale Utente Simulatore** (`Manuale_Utente.pdf`)](./pdf/Manuale%20Utente%20Simulatore.pdf) — Guida operativa all'interfaccia grafica del simulatore.
+  * [**Modello Fisico-Matematico** (`Modello Fisico-Matematico Simulatore.pdf`)](./pdf/Modello%20Fisico-Matematico%20Simulatore.pdf) — Trattazione formale delle equazioni, metodi RK4 / Newton–Raphson ed esempio numerico Falcon 9
+  * [**Analisi Codice** (`Analisi Codice Simulatore.pdf`)](./pdf/Analisi%20Codice%20Simulatore.pdf) — Spiegazione dettagliata delle funzioni, variabili e algoritmi implementati.
 
 ---
 
