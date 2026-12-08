@@ -5,7 +5,7 @@ Il software combina un motore fisico-numerico basato sul **Modello Runge–Kutta
 ---
 
 ## Aggiornamenti
-08/12/2026: Modello Fisico-Matematico Simulatore: Migliorato layout documento
+08/12/2026: Modello Fisico-Matematico Simulatore: Ottimizzazione layout documento
 
 ---
 
