@@ -12,7 +12,7 @@ Il software combina un motore fisico-numerico basato sul **Modello Runge–Kutta
 * **Diagnostica Fisica dei Fallimenti:** rileva automaticamente l'insufficienza di spinta statica al decollo, l'esaurimento del propellente prima della velocità orbitale o la spinta insufficiente del 2° stadio, tracciando la traiettoria balistica fino all'impatto al suolo.
 * **Plancia Telemetrica Interattiva & Esportazioni:**
   * Traiettoria orbitale su curvatura terrestre con calcolo dell'arco geodetico di **Downrange**, **MECO** e **SECO**;
-  * Grafici temporali di **Quota**, **Velocità**, **Accelerazione (g)** e **Angolo di Pitch (°)** ispezionabili puntualmente al clic del mouse;
+  * Grafici temporali di **Quota**, **Velocità**, **Accelerazione** e **Angolo di Pitch**. 
   
 ---
 
