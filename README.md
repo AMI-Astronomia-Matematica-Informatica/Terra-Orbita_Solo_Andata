@@ -20,9 +20,9 @@ Il software combina un motore fisico-numerico basato sul **Modello Runge–Kutta
 
 Il simulatore risolve le equazioni differenziali del moto a massa variabile nel piano geocentrico (x, y).
 Condizioni di simulazione:
-**Gravità centrale newtoniana** 
-**Atmosfera rotante** 
-**Effetto fionda della rotazione terrestre** 
+* **Gravità centrale newtoniana** 
+* **Atmosfera rotante** 
+* **Effetto fionda della rotazione terrestre** 
 
 ---
 
