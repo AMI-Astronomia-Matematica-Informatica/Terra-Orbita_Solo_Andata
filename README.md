@@ -1,4 +1,4 @@
-# Terra Orbita (Solo Andata)
+# Terra-Orbita (Solo Andata)
 Simulatore didattico sviluppato in Python per studiare l'ascesa atmosferica e l'inserzione in orbita circolare bassa di un lanciatore spaziale a due stadi.
 Il software combina un motore fisico-numerico basato sul **Modello Runge–Kutta del 4° ordine (RK4)** e **Newton–Raphson bidimensionale (Shooting Method)** con un'interfaccia grafica interattiva che permette sia di testare **7 lanciatori storici e moderni** sia di progettare razzi e motori inediti.
 
